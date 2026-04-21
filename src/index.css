@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Custom theme overrides for Tailwind v4 */
+@theme {
+  --color-primary: #3b82f6;
+  --color-primary-dark: #2563eb;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+/* Dark mode base styles */
+html {
+  font-family: var(--font-family-sans);
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+.dark body {
+  @apply bg-gray-950 text-gray-100;
+}
+
+/* Smooth transitions for dark mode toggle */
+body, .sidebar, .card {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
