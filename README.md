@@ -1,5 +1,7 @@
 # MedEquip Hub
 
+**Live Demo:** [https://medequiphub.vercel.app/](https://medequiphub.vercel.app/)
+
 A modern, minimal Medical Equipment Inventory & Request Dashboard built for **Afford Medical Technologies**.
 
 ## Tech Stack
